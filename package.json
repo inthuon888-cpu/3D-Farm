@@ -1,0 +1,17 @@
+{
+  "name": "veggie-island",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "เกาะพักใจ — เกมปลูกผัก 3D",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "dependencies": {
+    "@fontsource/mali": "^5.3.1",
+    "@fontsource/mitr": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
